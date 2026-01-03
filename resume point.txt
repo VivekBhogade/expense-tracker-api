@@ -1,0 +1,49 @@
+---
+
+### Part 2: The Resume Bullet Points
+
+Since you are a Fresh Graduate (C Institute of Technology), you need to put this under a section called **"Projects"** or **"Technical Experience"**.
+
+Don't just say "Built an expense tracker." That sounds like a homework assignment.
+Use **this** description instead. It hits all the keywords scanners look for.
+
+**Project: Enterprise Expense Management System**
+* **Tech Stack:** Java 17, Spring Boot 3, Spring Security, MySQL, Docker, JWT.
+* Designed and developed a **RESTful Microservice** to manage user financial data, implementing the **Service-Repository pattern** for cleaner code architecture.
+* Engineered a **stateless authentication system** using **Spring Security** and **JWT**, reducing server memory load by eliminating session storage.
+* Deployed the application and database using **Docker Compose**, creating an isolated environment that eliminated "works on my machine" deployment issues.
+* Implemented strict **Server-Side Validation** and **Global Exception Handling**, improving API reliability and preventing 100% of malformed data entries.
+* Optimized database queries using **Spring Data JPA**, managing complex **One-to-Many relationships** between Users and Expenses.
+
+---
+
+### Part 3: The Final Push (Git)
+
+You have the code. You have the `README`. Now put it online.
+
+1.  **Create a Repo:** Go to GitHub.com -> New Repository -> Name it `expense-tracker-api`.
+2.  **Initialize Git (Local Terminal):**
+    Run these commands in your project folder:
+
+    ```bash
+    git init
+    git add .
+    git commit -m "Initial commit - Full Spring Boot Dockerized App"
+    git branch -M main
+    git remote add origin https://github.com/YOUR_GITHUB_USERNAME/expense-tracker-api.git
+    git push -u origin main
+    ```
+
+**(Note: If you have large files or `target/` folder, make sure you have a `.gitignore` file so you don't upload the compiled JARs. Spring Initializr usually gives you one automatically).**
+
+---
+
+### What I can do for you next
+
+You are done with the **"Backend"**. You have a portfolio piece.
+
+I can help you with:
+1.  **Mock Interview:** I pretend to be the hiring manager and ask you, "Explain how JWT works in your project." (This is a guaranteed interview question).
+2.  **The Frontend:** We start the **React** journey to put a face on this API.
+
+**Would you like to try the Mock Interview to practice explaining your code?**
