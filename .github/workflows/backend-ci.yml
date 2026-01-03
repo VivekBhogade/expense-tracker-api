@@ -69,3 +69,26 @@ jobs:
       with:
         name: expense-tracker-jar
         path: target/*.jar
+
+# ... previous steps ...
+
+    # 5. Log in to Docker Hub
+    - name: Log in to Docker Hub
+      uses: docker/login-action@v3
+      with:
+        username: ${{ secrets.DOCKERHUB_USERNAME }}
+        password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+    # 6. Set up Docker Buildx (The tool that builds images)
+    - name: Set up Docker Buildx
+      uses: docker/setup-buildx-action@v3
+
+    # 7. Build and Push the Docker Image
+    - name: Build and push Docker image
+      uses: docker/build-push-action@v5
+      with:
+        context: .
+        push: true
+        # Replace 'your-username' below with your actual Docker Hub username!
+        # Example: vivekdev/expense-tracker-api:latest
+        tags: ${{ secrets.DOCKERHUB_USERNAME }}/expense-tracker-api:latest
